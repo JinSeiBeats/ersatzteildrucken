@@ -1,0 +1,709 @@
+{
+  "nav": {
+    "privatkundenloesung": "Private Customer Solution",
+    "fuerUnternehmen": "For Businesses",
+    "materialTechnik": "Material & Technology",
+    "hilfeInfo": "Help & Info",
+    "anmelden": "Log In",
+    "dropdown": {
+      "prozess": "How it works",
+      "anfrage": "Spare Part Form",
+      "treueprogramm": "Loyalty Program",
+      "geschenkkarte": "Gift Card",
+      "prozessUnternehmen": "Business Process",
+      "anfrageformularUnternehmen": "Business Request Form",
+      "portfolio": "Portfolio",
+      "medizintechnik": "Medical Technology",
+      "material": "Materials",
+      "wie3dDruckFunktioniert": "How 3D Printing Works",
+      "faq": "FAQ",
+      "nachhaltigkeit": "Sustainability",
+      "wald": "Forest",
+      "versandanleitung": "Shipping Guide"
+    }
+  },
+  "hero": {
+    "badge": "Spare part no longer available?",
+    "heading": "We reconstruct individual spare parts with",
+    "headingHighlight": "CT-Scan & 3D Printing",
+    "cta": "Request Now"
+  },
+  "process": {
+    "heading": "How it works",
+    "subheading": "Get your finished spare part in just a few steps!",
+    "vollstaendigerProzess": "Full Process",
+    "steps": {
+      "1": {
+        "number": "01",
+        "title": "Request & Package Selection",
+        "description": "Send us a request for your spare part project. Our team will advise you and recommend the right package for you!"
+      },
+      "2": {
+        "number": "02",
+        "title": "Send in Your Broken Part",
+        "description": "You will receive your insured shipping label with tracking by email. Please make sure your part is clean for the 3D scan."
+      },
+      "3": {
+        "number": "03",
+        "title": "3D Scan & Repair",
+        "description": "Your part is scanned and digitized. If necessary, we optimize your part with digital repair. Then it's prepared for 3D printing."
+      },
+      "4": {
+        "number": "04",
+        "title": "3D Printing",
+        "description": "Tailored to your requirements, your spare part is 3D printed using the recommended process and material."
+      },
+      "5": {
+        "number": "05",
+        "title": "Finished Spare Part",
+        "description": "We send you your finished spare part! If you have ordered multiple copies, we first send you one copy to validate the dimensional accuracy!"
+      }
+    }
+  },
+  "testimonials": {
+    "heading": "What our customers say",
+    "rating": "4.88 Excellent",
+    "items": [
+      {
+        "name": "Thomas M.",
+        "date": "3 hours ago",
+        "rating": 5,
+        "text": "Super fast delivery and the part fits perfectly. I didn't think it would be possible to achieve such precision!"
+      },
+      {
+        "name": "Sabine K.",
+        "date": "7.2.2026",
+        "rating": 5,
+        "text": "My old fridge is running again thanks to Ersatzteildrucken.de. The team was very helpful and answered all my questions."
+      },
+      {
+        "name": "Michael R.",
+        "date": "23.1.2026",
+        "rating": 5,
+        "text": "Excellent service! The spare part for my boat was no longer available – now it's like new. Many thanks!"
+      },
+      {
+        "name": "Anna L.",
+        "date": "21.7.2025",
+        "rating": 4,
+        "text": "Very good quality and fair prices. The process was simple and straightforward. Happy to recommend!"
+      }
+    ]
+  },
+  "gallery": {
+    "heading": "Spare Part Gallery",
+    "subheading": "Real projects, real solutions",
+    "ourSolution": "Our solution:",
+    "items": {
+      "kitchen": {
+        "title": "Spare part for your kitchen",
+        "description": "Guide rail broken and spare parts long out of stock. To preserve the cabinet, we reproduced the component.",
+        "solution": "Digital repair and SLA print from ABS-like resin.",
+        "tag": "SLA · Kitchen"
+      },
+      "boat": {
+        "title": "Spare part for your boat",
+        "description": "End cap for a sailboat boom. SLS print (Nylon PA12) for high durability.",
+        "solution": "SLS print in Nylon PA12 for maximum stability.",
+        "tag": "SLS · Boat"
+      },
+      "bike": {
+        "title": "Spare part for your bike rack",
+        "description": "Rack lock reconstructed by reverse engineering. SLA print (ABS-like resin).",
+        "solution": "Reverse engineering and SLA print for a precise reconstruction.",
+        "tag": "SLA · Bicycle"
+      },
+      "rv": {
+        "title": "Spare part for your motorhome",
+        "description": "Three individual parts digitally merged into one solid component. SLA print (resin).",
+        "solution": "Three separate parts were digitally merged into a single stable component.",
+        "tag": "SLA · Motorhome"
+      },
+      "garden": {
+        "title": "Spare part for your garden",
+        "description": "Tension wheel knob scanned with CT X-ray tomograph. SLS print in Nylon (PA12).",
+        "solution": "CT scan and SLS print in durable nylon.",
+        "tag": "SLS · Garden"
+      }
+    }
+  },
+  "requestForm": {
+    "heading": "Request Form",
+    "subheading": "What applies to you?",
+    "customerType": {
+      "business": "Business Customer",
+      "private": "Private Customer"
+    },
+    "geschaeftskunde": "Business Customer",
+    "privatkunde": "Private Customer",
+    "options": {
+      "intact": {
+        "title": "My part is intact",
+        "description": "1:1 Copy",
+        "subtitle": "1:1 Copy"
+      },
+      "broken": {
+        "title": "My part is broken",
+        "description": "Repair Service",
+        "subtitle": "Repair Service"
+      },
+      "lost": {
+        "title": "My part is lost",
+        "description": "Reconstruction",
+        "subtitle": "Reconstruction"
+      }
+    },
+    "cta": "Request Now",
+    "phone": "Prefer to call? Write to us on WhatsApp or call us directly!"
+  },
+  "packages": {
+    "heading": "Service Packages & Loyalty Points",
+    "subheading": "The right package for your spare part",
+    "tabs": {
+      "s": "S",
+      "m": "M",
+      "l": "L",
+      "extra": "EXTRA"
+    },
+    "goTo": "Go to Package",
+    "included": "What's included?",
+    "extras": "Add-ons",
+    "s": {
+      "title": "S Package",
+      "subtitle": "For parts up to a size of",
+      "size": "5 cm",
+      "included": [
+        "Personal consultation",
+        "1:1 copy using SLS or FDM 3D printing",
+        "3D scanning process",
+        "Quote for more than 1 copy"
+      ],
+      "extras": [
+        "Digital repair (for damaged parts)",
+        "SLA (resin printing), SLM on request (metal printing)"
+      ],
+      "cta": "Request now"
+    },
+    "m": {
+      "title": "M Package",
+      "subtitle": "For parts up to a size of",
+      "size": "10 cm",
+      "included": [
+        "Personal consultation",
+        "1:1 copy using SLS or FDM 3D printing",
+        "3D scanning process",
+        "Quote for more than 1 copy"
+      ],
+      "extras": [
+        "Digital repair (for damaged parts)",
+        "SLA (resin printing), SLM on request (metal printing)"
+      ],
+      "cta": "Request now"
+    },
+    "l": {
+      "title": "L Package",
+      "subtitle": "For parts up to a size of",
+      "size": "16 cm",
+      "included": [
+        "Personal consultation",
+        "1:1 copy using SLS or FDM 3D printing",
+        "3D scanning process",
+        "Quote for more than 1 copy"
+      ],
+      "extras": [
+        "Digital repair (for damaged parts)",
+        "SLA (resin printing), SLM on request (metal printing)"
+      ],
+      "cta": "Request now"
+    },
+    "extra": {
+      "title": "EXTRA Package",
+      "subtitle": "For particularly large or complex parts",
+      "size": "",
+      "included": [
+        "Personal consultation",
+        "1:1 copy using SLS or FDM 3D printing",
+        "3D scanning process",
+        "Quote for more than 1 copy",
+        "CT scan for complex geometries"
+      ],
+      "extras": [
+        "Digital repair (for damaged parts)",
+        "SLA (resin printing), SLM on request (metal printing)"
+      ],
+      "cta": "Request now"
+    }
+  },
+  "loyalty": {
+    "heading": "Loyalty Points",
+    "subheading": "Collect points and receive rewards",
+    "cta": "Become a Member",
+    "description": "Invite friends or order spare parts to earn points for discounts!",
+    "tree": "For every 2nd spare part we plant a tree. We handle the planting, you become a certified tree sponsor with your own certificate!",
+    "programLink": "Secure your rewards now – learn more here",
+    "programBtn": "To the Program",
+    "steps": {
+      "1": {
+        "number": "01",
+        "title": "Register",
+        "description": "Register as a member now to participate in the loyalty program."
+      },
+      "2": {
+        "number": "02",
+        "title": "Earn Points",
+        "description": "1 order = 1 point\n1 friend invited = 1 point\n*for the friend's first order"
+      },
+      "3": {
+        "number": "03",
+        "title": "Receive Rewards",
+        "description": "Redeem points for various discounts & receive rewards for reaching milestones"
+      }
+    },
+    "programStufen": "Program Tiers",
+    "programStuferSub": "Buy packages now and earn points!"
+  },
+  "giftCard": {
+    "heading": "Gift Card",
+    "price": "10 €",
+    "description": "Give your loved ones the gift of a repair!",
+    "note": "Please note! This is an electronic voucher!",
+    "pdfNote": "PDFs for printing as gift cards are available.",
+    "amount": "Amount",
+    "quantity": "Quantity",
+    "forWhom": "Who is the gift card for?",
+    "forOther": "For another person",
+    "forSelf": "For myself",
+    "recipientEmail": "Recipient's email address *",
+    "recipientName": "Recipient's name",
+    "validity": "The gift card expires 24 months after purchase.",
+    "otherAmount": "Other amount",
+    "cta": "Buy"
+  },
+  "prozess": {
+    "heading": "How does the ordering process work?",
+    "subheading": "Your finished spare part in 8 simple steps",
+    "steps": {
+      "1": {
+        "number": "1.",
+        "title": "Your Request",
+        "description": "Start your process with a request via our request form. Upload photos and describe your problem. Receive a response within 24 hours.",
+        "benefits": []
+      },
+      "2": {
+        "number": "2.",
+        "title": "Quote & Consultation",
+        "description": "We review your request and create a tailored quote for you. If needed, we will consult with you by phone or email.",
+        "benefits": []
+      },
+      "3": {
+        "number": "3.",
+        "title": "Shipping Your Component",
+        "description": "Send us your defective part. We will provide you with a shipping label for insured delivery.",
+        "benefits": [
+          "Insured outbound and return shipping (included in the package)",
+          "Tracking for your parcel"
+        ]
+      },
+      "4": {
+        "number": "4.",
+        "title": "3D Scanning",
+        "description": "Using state-of-the-art 3D scanning technology, we capture every detail of your spare part.",
+        "benefits": [
+          "No own 3D model required",
+          "Extremely precise scans",
+          "Capture of complex geometries"
+        ]
+      },
+      "5": {
+        "number": "5.",
+        "title": "Digital Repair",
+        "description": "If your part is damaged, we repair it digitally: missing areas are reconstructed and optimized.",
+        "benefits": [
+          "Missing parts are added",
+          "Geometries are optimized"
+        ]
+      },
+      "6": {
+        "number": "6.",
+        "title": "CAD Design",
+        "description": "Based on the scan, our engineers create a precise CAD model of your spare part.",
+        "benefits": []
+      },
+      "7": {
+        "number": "7.",
+        "title": "3D Printing",
+        "description": "Tailored to your requirements, your spare part is 3D printed using the recommended process and material.",
+        "benefits": []
+      },
+      "8": {
+        "number": "8.",
+        "title": "Delivery and Completion",
+        "description": "Your finished spare part is carefully packaged and sent back to you insured.",
+        "benefits": [
+          "Insured shipping",
+          "File saved for repeat orders"
+        ]
+      }
+    },
+    "whyUs": "Why should you choose Ersatzteildrucken.de?",
+    "benefits": [
+      "State-of-the-art 3D scanning technology",
+      "Experienced engineers",
+      "Insured shipping",
+      "Short delivery times – average 1-2 weeks",
+      "Repeat orders possible at any time",
+      "Fair and transparent pricing"
+    ]
+  },
+  "prozessUnternehmen": {
+    "heading": "How does the process work for businesses?",
+    "subheading": "Professional service for business customers",
+    "cta": "Request now",
+    "steps": {
+      "1": {
+        "number": "1.",
+        "title": "Submit Request",
+        "description": "Contact us via our business form with your specific requirements."
+      },
+      "2": {
+        "number": "2.",
+        "title": "Consultation",
+        "description": "We analyze your requirements and create a tailored offer."
+      },
+      "3": {
+        "number": "3.",
+        "title": "Send Component",
+        "description": "You send us your component. We handle the insured shipping."
+      },
+      "4": {
+        "number": "4.",
+        "title": "3D Scanning",
+        "description": "High-precision 3D scanning of your component with state-of-the-art technology."
+      },
+      "5": {
+        "number": "5.",
+        "title": "Digital Repair / CAD",
+        "description": "Reconstruction and optimization of the component for 3D printing."
+      },
+      "6": {
+        "number": "6.",
+        "title": "Prototype & Approval",
+        "description": "We produce a prototype and obtain your approval."
+      },
+      "7": {
+        "number": "7.",
+        "title": "Production",
+        "description": "Series production of your parts in the desired quantity."
+      },
+      "8": {
+        "number": "8.",
+        "title": "Delivery",
+        "description": "Punctual delivery with complete documentation."
+      }
+    }
+  },
+  "anfrageUnternehmen": {
+    "heading": "Business Request Form",
+    "subheading": "How can we help you?",
+    "services": {
+      "ersatzteilservice": "Spare Part Service",
+      "expressService": "Express Service",
+      "partnerWerden": "Become a Partner",
+      "serienproduktion": "Series Production",
+      "produktEntwicklung": "Product Development",
+      "individuelleAnfrage": "Individual Request"
+    }
+  },
+  "portfolio": {
+    "heading": "Additive Manufacturing: From Spare Parts to 3D-Printed Tools",
+    "subheading": "Our services at a glance",
+    "wasFuerDich": "What we do for you",
+    "praxisbeispiel": "Real-world example",
+    "sections": {
+      "nachfertigung": {
+        "title": "Reproduction",
+        "description": "We precisely reproduce no longer available components – from simple housing parts to complex mechanics.",
+        "example": "Guide rail of a kitchen drawer – scanned from the original and reproduced using SLA process."
+      },
+      "rapidPrototyping": {
+        "title": "Rapid Prototyping",
+        "description": "From idea to functional prototype in the shortest time. Ideal for product development and testing.",
+        "example": "Development of a new housing design for a medical device."
+      },
+      "kleinserie": {
+        "title": "Flexible Small Series Production",
+        "description": "Cost-effective production of small series without tooling costs. Ideal for 1-500 pieces.",
+        "example": "Production of 50 brackets for a machine manufacturer – delivered just in time."
+      },
+      "vorrichtungen": {
+        "title": "Production of Fixtures",
+        "description": "Custom production fixtures, brackets and gauges for your manufacturing.",
+        "example": "Assembly aid for an automotive production line."
+      }
+    }
+  },
+  "material": {
+    "heading": "Plastics for versatile applications",
+    "subheading": "The right material for your project",
+    "verfahren": "Process",
+    "vorteile": "Advantages:",
+    "geeignetFuer": "Suitable for:",
+    "materials": {
+      "nylonPA12": {
+        "title": "Nylon PA12 – The durable all-rounder",
+        "verfahren": "SLS (Selective Laser Sintering)",
+        "vorteile": "Nylon PA12 is a true multi-talent in 3D printing. It offers an excellent balance of stability, flexibility and detail accuracy. The printed parts are durable, long-lasting and functional.",
+        "geeignetFuer": [
+          "Precision gears",
+          "Fastening clips for shelves or cables",
+          "Precise adapters for household appliances"
+        ]
+      },
+      "pla": {
+        "title": "PLA – Sustainable, precise and easy to process",
+        "verfahren": "FDM (Fused Deposition Modeling)",
+        "vorteile": "PLA is a biodegradable polymer from renewable raw materials. Easy to process, low shrinkage, available in numerous colors.",
+        "geeignetFuer": [
+          "Decorative vases, bowls or flower pots",
+          "Name plates or door signs",
+          "DIY gift ideas like personalized holders"
+        ]
+      },
+      "petg": {
+        "title": "PETG – The robust all-round compromise",
+        "verfahren": "FDM (Fused Deposition Modeling)",
+        "vorteile": "PETG combines the easy processing of PLA with the higher resistance of ABS. Moisture-resistant and temperature-stable up to approx. 70–80 °C.",
+        "geeignetFuer": [
+          "Housings for electronic devices",
+          "Waterproof containers",
+          "Replacement parts for household appliances"
+        ]
+      },
+      "asa": {
+        "title": "ASA – UV-resistant and weatherproof",
+        "verfahren": "FDM (Fused Deposition Modeling)",
+        "vorteile": "ASA is specially developed for outdoor use. UV-resistant, weatherproof and stable in strong sunlight.",
+        "geeignetFuer": [
+          "Outdoor light housings",
+          "Automotive attachments or wing mirrors",
+          "Garden tools"
+        ]
+      },
+      "tpu": {
+        "title": "TPU – Flexible, elastic, shock-absorbing",
+        "verfahren": "FDM / SLS",
+        "vorteile": "TPU is a rubber-like filament with high flexibility, tear resistance and abrasion resistance. Ideal for shock-absorbing parts.",
+        "geeignetFuer": [
+          "Protective cases for smartphones",
+          "Sealing rings or flexible connectors",
+          "Shoe soles or handles"
+        ]
+      },
+      "resin": {
+        "title": "Resin – Highest detail accuracy",
+        "verfahren": "SLA / DLP",
+        "vorteile": "Resin prints are characterized by extreme surface quality and detail accuracy. Ideal for filigree models and prototypes.",
+        "geeignetFuer": [
+          "Jewelry and model parts",
+          "Dental models",
+          "Highly detailed prototypes"
+        ]
+      }
+    }
+  },
+  "wie3dDruck": {
+    "heading": "How does 3D printing work?",
+    "subheading": "The basic principles explained",
+    "intro": "3D printing, also known as additive manufacturing, is a process in which three-dimensional objects are built up layer by layer from a digital design.",
+    "sections": {
+      "fdm": {
+        "title": "FDM – Fused Deposition Modeling",
+        "description": "The most widely used 3D printing process. A plastic filament is heated and applied layer by layer."
+      },
+      "sls": {
+        "title": "SLS – Selective Laser Sintering",
+        "description": "High-precision process for complex geometries. A laser sinters plastic powder together layer by layer."
+      },
+      "sla": {
+        "title": "SLA – Stereolithography",
+        "description": "A UV laser cures liquid resin. Highest surface quality and detail accuracy."
+      }
+    }
+  },
+  "medizintechnik": {
+    "heading": "3D Printing for Medical Technology",
+    "subheading": "Precision that improves lives",
+    "intro": "Every medical device is different – and that is exactly what we respond to with our individual spare parts service.",
+    "sections": {
+      "kosteneffizienz": {
+        "title": "Cost Efficiency",
+        "description": "Repairing medical devices is worthwhile – especially when spare parts are no longer available from the manufacturer."
+      },
+      "nachhaltigkeit": {
+        "title": "Sustainability",
+        "description": "Repair rather than replace – this principle is becoming increasingly important in medical technology."
+      }
+    },
+    "cta": "Request Now"
+  },
+  "nachhaltigkeit": {
+    "heading": "Sustainability Meets Innovation",
+    "intro": "In a world increasingly searching for solutions, 3D printing is at the forefront of the sustainable revolution.",
+    "sections": {
+      "reparieren": {
+        "title": "Repair Instead of Replace: The Key to Sustainability",
+        "warum": "Why 3D printing and sustainability go hand in hand",
+        "description": "3D printing transforms our way of thinking, designing and manufacturing. By adding material only where it is needed, we minimize waste."
+      },
+      "kreislauf": {
+        "title": "Circular Economy through 3D Printing",
+        "description": "We support a circular economy by repairing defective parts instead of discarding them."
+      }
+    }
+  },
+  "wald": {
+    "heading": "We're planting a forest – are you in?",
+    "subheading": "Mission Sustainability",
+    "description": "For every second spare part ordered, we plant a tree together with PLANT-MY-TREE. You become a certified tree sponsor with your own certificate!",
+    "partnership": "Our partnership with PLANT-MY-TREE",
+    "partnershipDesc": "PLANT-MY-TREE is a certified organization that operates sustainable reforestation projects.",
+    "cta": "Plant a tree now"
+  },
+  "versandanleitung": {
+    "heading": "Shipping Guide",
+    "subheading": "How to send your part to us",
+    "intro": "To ensure that your part arrives safely and can be processed quickly, please follow these packing instructions.",
+    "steps": {
+      "1": {
+        "number": "01",
+        "title": "Clean your part",
+        "description": "Please make sure your part is clean before sending. Dirt or grease can affect the scan quality."
+      },
+      "2": {
+        "number": "02",
+        "title": "Pack securely",
+        "description": "Wrap your part in bubble wrap or soft material. Place it in a sturdy box with adequate padding."
+      },
+      "3": {
+        "number": "03",
+        "title": "Use the provided label",
+        "description": "After order confirmation, you will receive an insured shipping label by email. Print it out and attach it to your package."
+      },
+      "4": {
+        "number": "04",
+        "title": "Drop off at a parcel shop",
+        "description": "Drop off your package at the nearest parcel shop. Keep the receipt for tracking."
+      }
+    },
+    "tipsHeading": "Packaging Tips",
+    "tips": [
+      "Use a box that is at least 5 cm larger than the part on all sides",
+      "Fill empty spaces with crumpled paper or foam chips",
+      "Mark fragile parts clearly as FRAGILE",
+      "Include a note with your order number inside the package"
+    ],
+    "cta": "Request Now"
+  },
+  "faq": {
+    "heading": "Frequently Asked Questions",
+    "searchPlaceholder": "Looking for something?",
+    "categories": {
+      "allgemein": "General",
+      "reparatur": "Repair & Production",
+      "versand": "Shipping",
+      "unternehmen": "For Businesses"
+    },
+    "allgemein": [
+      {
+        "question": "When is this service right for me?",
+        "answer": "Our service is just right for you when:\n• The manufacturer no longer sells individual spare parts\n• Your part is broken or cracked\n• A corner is missing\n• It's otherwise broken, for example a thread is worn\n• One of several parts has gone missing\n• You want to customize a part"
+      },
+      {
+        "question": "How is my spare part created with 3D printing?",
+        "answer": "Our process is simple and transparent: You submit a request, send us your broken part, we scan, repair and 3D print it new – and then send your spare part back to you insured."
+      },
+      {
+        "question": "How long does it take to receive my spare part?",
+        "answer": "From your request to holding your finished spare part, it takes an average of 1-2 weeks. If you need it faster, we offer our Express Service!"
+      },
+      {
+        "question": "How many copies can I order?",
+        "answer": "You can order as many copies as you like! We store the file of your spare part internally for you!"
+      },
+      {
+        "question": "What if I need the same part again later?",
+        "answer": "We save the 3D print file of your spare part for you and you can reorder at any time."
+      },
+      {
+        "question": "What information do you need from me?",
+        "answer": "We request all relevant information in our spare part form."
+      },
+      {
+        "question": "I need more help or have further questions.",
+        "answer": "No problem, simply send us a request with all the details that are still unclear to you!"
+      }
+    ],
+    "reparatur": [
+      {
+        "question": "What materials can you print?",
+        "answer": "We print in: Nylon PA12 (SLS), PLA, PETG, ASA, TPU (FDM) and Resin (SLA/DLP)."
+      },
+      {
+        "question": "How large can the part be?",
+        "answer": "S (up to 5cm), M (up to 10cm), L (up to 16cm) and EXTRA for particularly large parts."
+      },
+      {
+        "question": "Can I also have metal parts printed?",
+        "answer": "Yes, metal printing is possible via our SLM process as an add-on option."
+      }
+    ],
+    "versand": [
+      {
+        "question": "How does shipping my part work?",
+        "answer": "After order confirmation, you will receive an insured shipping label by email."
+      },
+      {
+        "question": "Are shipping costs included in the price?",
+        "answer": "Yes! Our packages include insured outbound and return shipping."
+      },
+      {
+        "question": "Which countries do you ship to?",
+        "answer": "We ship within Germany and to selected EU countries."
+      }
+    ],
+    "unternehmen": [
+      {
+        "question": "Do you offer volume discounts?",
+        "answer": "Yes, for small series production and larger quantities we offer attractive tiered pricing."
+      },
+      {
+        "question": "Can I sign an NDA?",
+        "answer": "Of course. We treat all customer data confidentially."
+      },
+      {
+        "question": "How quickly can express orders be processed?",
+        "answer": "With our Express Service, delivery times of 3-5 business days are possible."
+      }
+    ]
+  },
+  "footer": {
+    "newsletter": {
+      "heading": "Sign up for newsletter & secure benefits",
+      "placeholder": "Email *",
+      "consent": "Sign up for newsletter & secure benefits *",
+      "submit": "Submit"
+    },
+    "links": {
+      "support": "Support",
+      "impressum": "Imprint",
+      "datenschutz": "Privacy Policy",
+      "agb": "Terms & Conditions",
+      "widerruf": "Right of Withdrawal"
+    },
+    "copyright": "© 2025 Ersatzteildrucken.de"
+  },
+  "meta": {
+    "title": "Ersatzteildrucken.de – 3D Printed Spare Parts",
+    "description": "We scan defective components, repair them digitally & produce precise 3D prints. Perfect for spare parts no longer available – request now!"
+  }
+}

@@ -1,0 +1,709 @@
+{
+  "nav": {
+    "privatkundenloesung": "Particuliere Oplossing",
+    "fuerUnternehmen": "Voor Bedrijven",
+    "materialTechnik": "Materiaal & Techniek",
+    "hilfeInfo": "Hulp & Info",
+    "anmelden": "Inloggen",
+    "dropdown": {
+      "prozess": "Hoe het werkt",
+      "anfrage": "Aanvraagformulier",
+      "treueprogramm": "Loyaliteitsprogramma",
+      "geschenkkarte": "Cadeaukaart",
+      "prozessUnternehmen": "Bedrijfsproces",
+      "anfrageformularUnternehmen": "Bedrijfsaanvraag",
+      "portfolio": "Portfolio",
+      "medizintechnik": "Medische Technologie",
+      "material": "Materialen",
+      "wie3dDruckFunktioniert": "Hoe 3D-printen werkt",
+      "faq": "FAQ",
+      "nachhaltigkeit": "Duurzaamheid",
+      "wald": "Woud",
+      "versandanleitung": "Verzendgids"
+    }
+  },
+  "hero": {
+    "badge": "Reserveonderdeel niet meer beschikbaar?",
+    "heading": "Wij reconstrueren individuele reserveonderdelen met",
+    "headingHighlight": "CT-Scan & 3D Printen",
+    "cta": "Nu Aanvragen"
+  },
+  "process": {
+    "heading": "Zo werkt het",
+    "subheading": "In een paar stappen naar uw klaar reserveonderdeel!",
+    "vollstaendigerProzess": "Volledig Proces",
+    "steps": {
+      "1": {
+        "number": "01",
+        "title": "Aanvraag & Pakketkeuze",
+        "description": "Stuur ons een aanvraag voor uw reserveonderdeelproject. Ons team adviseert u en beveelt het juiste pakket aan!"
+      },
+      "2": {
+        "number": "02",
+        "title": "Kapot onderdeel insturen",
+        "description": "U ontvangt uw verzekerd verzendetiket met tracking per e-mail. Zorg ervoor dat uw onderdeel schoon is voor de 3D-scan."
+      },
+      "3": {
+        "number": "03",
+        "title": "3D Scan & Reparatie",
+        "description": "Uw onderdeel wordt gescand en gedigitaliseerd. Indien nodig optimaliseren wij uw onderdeel met digitale reparatie. Daarna wordt het voorbereid voor 3D printen."
+      },
+      "4": {
+        "number": "04",
+        "title": "3D Printen",
+        "description": "Afgestemd op uw wensen wordt uw reserveonderdeel 3D geprint met het aanbevolen proces en materiaal."
+      },
+      "5": {
+        "number": "05",
+        "title": "Klaar Reserveonderdeel",
+        "description": "Wij sturen u uw klaar reserveonderdeel! Als u meerdere kopieën heeft besteld, sturen wij eerst één kopie om de maatnauwkeurigheid te valideren!"
+      }
+    }
+  },
+  "testimonials": {
+    "heading": "Wat onze klanten zeggen",
+    "rating": "4,88 Uitstekend",
+    "items": [
+      {
+        "name": "Thomas M.",
+        "date": "3 uur geleden",
+        "rating": 5,
+        "text": "Super snelle levering en het onderdeel past perfect. Ik had niet gedacht dat zulke precisie mogelijk was!"
+      },
+      {
+        "name": "Sabine K.",
+        "date": "7.2.2026",
+        "rating": 5,
+        "text": "Mijn oude koelkast werkt weer dankzij Ersatzteildrucken.de. Het team was zeer behulpzaam en beantwoordde al mijn vragen."
+      },
+      {
+        "name": "Michael R.",
+        "date": "23.1.2026",
+        "rating": 5,
+        "text": "Uitstekende service! Het reserveonderdeel voor mijn boot was niet meer beschikbaar – nu is het als nieuw. Heel erg bedankt!"
+      },
+      {
+        "name": "Anna L.",
+        "date": "21.7.2025",
+        "rating": 4,
+        "text": "Zeer goede kwaliteit en eerlijke prijzen. Het proces was eenvoudig en ongecompliceerd. Ik beveel het graag aan."
+      }
+    ]
+  },
+  "gallery": {
+    "heading": "Reserveonderdelen Galerie",
+    "subheading": "Echte projecten, echte oplossingen",
+    "ourSolution": "Onze oplossing:",
+    "items": {
+      "kitchen": {
+        "title": "Reserveonderdeel voor uw keuken",
+        "description": "Geleidingsrail gebroken en reserveonderdelen al lang uitverkocht. Om de kast te behouden, hebben wij het onderdeel gereproduceerd.",
+        "solution": "Digitale reparatie en SLA-print van ABS-achtig kunsthars.",
+        "tag": "SLA · Keuken"
+      },
+      "boat": {
+        "title": "Reserveonderdeel voor uw boot",
+        "description": "Eindkap voor de giek van een zeilboot. SLS-print (Nylon PA12) voor hoge duurzaamheid.",
+        "solution": "SLS-print in Nylon PA12 voor maximale stabiliteit.",
+        "tag": "SLS · Boot"
+      },
+      "bike": {
+        "title": "Reserveonderdeel voor uw fietsendrager",
+        "description": "Vergrendeling van de drager gereconstrueerd via reverse engineering. SLA-print (ABS-achtig kunsthars).",
+        "solution": "Reverse engineering en SLA-print voor een nauwkeurige reconstructie.",
+        "tag": "SLA · Fiets"
+      },
+      "rv": {
+        "title": "Reserveonderdeel voor uw camper",
+        "description": "Drie afzonderlijke onderdelen digitaal samengevoegd tot één massief onderdeel. SLA-print (kunsthars).",
+        "solution": "Drie afzonderlijke delen werden digitaal samengevoegd tot één stabiel onderdeel.",
+        "tag": "SLA · Camper"
+      },
+      "garden": {
+        "title": "Reserveonderdeel voor uw tuin",
+        "description": "Spanwielknop gescand met CT-röntgentomograaf. SLS-print in nylon (PA12).",
+        "solution": "CT-scan en SLS-print in duurzaam nylon.",
+        "tag": "SLS · Tuin"
+      }
+    }
+  },
+  "requestForm": {
+    "heading": "Aanvraagformulier",
+    "subheading": "Wat is van toepassing op u?",
+    "customerType": {
+      "business": "Zakelijke Klant",
+      "private": "Particuliere Klant"
+    },
+    "geschaeftskunde": "Zakelijke Klant",
+    "privatkunde": "Particuliere Klant",
+    "options": {
+      "intact": {
+        "title": "Mijn onderdeel is heel",
+        "description": "1:1 Kopie",
+        "subtitle": "1:1 Kopie"
+      },
+      "broken": {
+        "title": "Mijn onderdeel is kapot",
+        "description": "Reparatieservice",
+        "subtitle": "Reparatieservice"
+      },
+      "lost": {
+        "title": "Mijn onderdeel is verloren",
+        "description": "Reconstructie",
+        "subtitle": "Reconstructie"
+      }
+    },
+    "cta": "Nu Aanvragen",
+    "phone": "Liever bellen? Schrijf ons op WhatsApp of bel ons direct!"
+  },
+  "packages": {
+    "heading": "Servicepakketten & Loyaliteitspunten",
+    "subheading": "Het juiste pakket voor uw reserveonderdeel",
+    "tabs": {
+      "s": "S",
+      "m": "M",
+      "l": "L",
+      "extra": "EXTRA"
+    },
+    "goTo": "Naar Pakket",
+    "included": "Wat zit erin?",
+    "extras": "Extra opties",
+    "s": {
+      "title": "S Pakket",
+      "subtitle": "Voor onderdelen tot een grootte van",
+      "size": "5 cm",
+      "included": [
+        "Persoonlijk advies",
+        "1:1 kopie via SLS of FDM 3D printen",
+        "3D scanproces",
+        "Offerte voor meer dan 1 kopie"
+      ],
+      "extras": [
+        "Digitale reparatie (voor beschadigde onderdelen)",
+        "SLA (harsprinten), SLM op aanvraag (metaalprinten)"
+      ],
+      "cta": "Nu aanvragen"
+    },
+    "m": {
+      "title": "M Pakket",
+      "subtitle": "Voor onderdelen tot een grootte van",
+      "size": "10 cm",
+      "included": [
+        "Persoonlijk advies",
+        "1:1 kopie via SLS of FDM 3D printen",
+        "3D scanproces",
+        "Offerte voor meer dan 1 kopie"
+      ],
+      "extras": [
+        "Digitale reparatie (voor beschadigde onderdelen)",
+        "SLA (harsprinten), SLM op aanvraag (metaalprinten)"
+      ],
+      "cta": "Nu aanvragen"
+    },
+    "l": {
+      "title": "L Pakket",
+      "subtitle": "Voor onderdelen tot een grootte van",
+      "size": "16 cm",
+      "included": [
+        "Persoonlijk advies",
+        "1:1 kopie via SLS of FDM 3D printen",
+        "3D scanproces",
+        "Offerte voor meer dan 1 kopie"
+      ],
+      "extras": [
+        "Digitale reparatie (voor beschadigde onderdelen)",
+        "SLA (harsprinten), SLM op aanvraag (metaalprinten)"
+      ],
+      "cta": "Nu aanvragen"
+    },
+    "extra": {
+      "title": "EXTRA Pakket",
+      "subtitle": "Voor bijzonder grote of complexe onderdelen",
+      "size": "",
+      "included": [
+        "Persoonlijk advies",
+        "1:1 kopie via SLS of FDM 3D printen",
+        "3D scanproces",
+        "Offerte voor meer dan 1 kopie",
+        "CT-scan voor complexe geometrieën"
+      ],
+      "extras": [
+        "Digitale reparatie (voor beschadigde onderdelen)",
+        "SLA (harsprinten), SLM op aanvraag (metaalprinten)"
+      ],
+      "cta": "Nu aanvragen"
+    }
+  },
+  "loyalty": {
+    "heading": "Loyaliteitspunten",
+    "subheading": "Punten sparen en beloningen ontvangen",
+    "cta": "Lid worden",
+    "description": "Nodig vrienden uit of bestel reserveonderdelen om punten te verdienen voor kortingen!",
+    "tree": "Voor elk 2e reserveonderdeel planten wij een boom. Wij regelen het planten, u wordt gecertificeerd boompleeouder met eigen certificaat!",
+    "programLink": "Veilig nu uw beloningen – meer informatie hier",
+    "programBtn": "Naar het programma",
+    "steps": {
+      "1": {
+        "number": "01",
+        "title": "Registreren",
+        "description": "Registreer u nu als lid om deel te nemen aan het loyaliteitsprogramma."
+      },
+      "2": {
+        "number": "02",
+        "title": "Punten sparen",
+        "description": "1 bestelling = 1 punt\n1 vriend uitnodigen = 1 punt\n*voor de eerste bestelling van de vriend"
+      },
+      "3": {
+        "number": "03",
+        "title": "Beloningen ontvangen",
+        "description": "Wissel punten in voor diverse kortingen & ontvang beloningen voor het bereiken van mijlpalen"
+      }
+    },
+    "programStufen": "Programmaniveaus",
+    "programStuferSub": "Koop nu pakketten en verdien punten!"
+  },
+  "giftCard": {
+    "heading": "Cadeaukaart",
+    "price": "10 €",
+    "description": "Schenk uw dierbaren een reparatie!",
+    "note": "Let op! Dit is een elektronische cadeaubon!",
+    "pdfNote": "PDF's om af te drukken als cadeaukaart zijn beschikbaar.",
+    "amount": "Bedrag",
+    "quantity": "Aantal",
+    "forWhom": "Voor wie is de cadeaukaart?",
+    "forOther": "Voor een andere persoon",
+    "forSelf": "Voor mezelf",
+    "recipientEmail": "E-mailadres van de ontvanger *",
+    "recipientName": "Naam van de ontvanger",
+    "validity": "De cadeaukaart verloopt 24 maanden na aankoop.",
+    "otherAmount": "Ander bedrag",
+    "cta": "Kopen"
+  },
+  "prozess": {
+    "heading": "Hoe werkt het bestelproces?",
+    "subheading": "Uw klaar reserveonderdeel in 8 eenvoudige stappen",
+    "steps": {
+      "1": {
+        "number": "1.",
+        "title": "Uw aanvraag",
+        "description": "Start uw proces met een aanvraag via ons aanvraagformulier. Upload foto's en beschrijf uw probleem. Ontvang binnen 24 uur een reactie.",
+        "benefits": []
+      },
+      "2": {
+        "number": "2.",
+        "title": "Offerte & Advies",
+        "description": "Wij beoordelen uw aanvraag en stellen een op maat gemaakte offerte voor u op. Indien nodig adviseren wij u telefonisch of per e-mail.",
+        "benefits": []
+      },
+      "3": {
+        "number": "3.",
+        "title": "Verzending van uw onderdeel",
+        "description": "Stuur ons uw defecte onderdeel. Wij verzorgen het verzendetiket voor verzekerd transport.",
+        "benefits": [
+          "Verzekerd heen- en retourvervoer (inbegrepen in het pakket)",
+          "Tracking voor uw pakket"
+        ]
+      },
+      "4": {
+        "number": "4.",
+        "title": "3D Scanning",
+        "description": "Met de modernste 3D-scantechnologie leggen wij elk detail van uw reserveonderdeel vast.",
+        "benefits": [
+          "Geen eigen 3D-model vereist",
+          "Extreem nauwkeurige scans",
+          "Vastlegging van complexe geometrieën"
+        ]
+      },
+      "5": {
+        "number": "5.",
+        "title": "Digitale Reparatie",
+        "description": "Als uw onderdeel beschadigd is, repareren wij het digitaal: ontbrekende gebieden worden gereconstrueerd en geoptimaliseerd.",
+        "benefits": [
+          "Ontbrekende delen worden toegevoegd",
+          "Geometrieën worden geoptimaliseerd"
+        ]
+      },
+      "6": {
+        "number": "6.",
+        "title": "CAD-ontwerp",
+        "description": "Op basis van de scan maken onze ingenieurs een nauwkeurig CAD-model van uw reserveonderdeel.",
+        "benefits": []
+      },
+      "7": {
+        "number": "7.",
+        "title": "3D Printen",
+        "description": "Afgestemd op uw wensen wordt uw reserveonderdeel 3D geprint met het aanbevolen proces en materiaal.",
+        "benefits": []
+      },
+      "8": {
+        "number": "8.",
+        "title": "Levering en Afsluiting",
+        "description": "Uw klaar reserveonderdeel wordt zorgvuldig verpakt en verzekerd naar u teruggestuurd.",
+        "benefits": [
+          "Verzekerde verzending",
+          "Bestand opgeslagen voor nabestellingen"
+        ]
+      }
+    },
+    "whyUs": "Waarom zou u kiezen voor Ersatzteildrucken.de?",
+    "benefits": [
+      "Modernste 3D-scantechnologie",
+      "Ervaren ingenieurs",
+      "Verzekerde verzending",
+      "Korte levertijden – gemiddeld 1-2 weken",
+      "Nabestellingen altijd mogelijk",
+      "Eerlijke en transparante prijzen"
+    ]
+  },
+  "prozessUnternehmen": {
+    "heading": "Hoe verloopt het proces voor bedrijven?",
+    "subheading": "Professionele service voor zakelijke klanten",
+    "cta": "Nu aanvragen",
+    "steps": {
+      "1": {
+        "number": "1.",
+        "title": "Aanvraag indienen",
+        "description": "Neem contact met ons op via ons bedrijfsformulier met uw specifieke vereisten."
+      },
+      "2": {
+        "number": "2.",
+        "title": "Adviesgesprek",
+        "description": "Wij analyseren uw vereisten en stellen een op maat gemaakte offerte op."
+      },
+      "3": {
+        "number": "3.",
+        "title": "Onderdeel insturen",
+        "description": "U stuurt ons uw onderdeel. Wij verzorgen de verzekerde verzending."
+      },
+      "4": {
+        "number": "4.",
+        "title": "3D Scanning",
+        "description": "Hoogprecisie 3D-scanning van uw onderdeel met de modernste technologie."
+      },
+      "5": {
+        "number": "5.",
+        "title": "Digitale Reparatie / CAD",
+        "description": "Reconstructie en optimalisatie van het onderdeel voor 3D printen."
+      },
+      "6": {
+        "number": "6.",
+        "title": "Prototype & Goedkeuring",
+        "description": "Wij produceren een prototype en vragen uw goedkeuring."
+      },
+      "7": {
+        "number": "7.",
+        "title": "Productie",
+        "description": "Serieproductie van uw onderdelen in het gewenste aantal."
+      },
+      "8": {
+        "number": "8.",
+        "title": "Levering",
+        "description": "Tijdige levering met volledige documentatie."
+      }
+    }
+  },
+  "anfrageUnternehmen": {
+    "heading": "Aanvraagformulier voor Bedrijven",
+    "subheading": "Waarmee kunnen wij u helpen?",
+    "services": {
+      "ersatzteilservice": "Reserveonderdelenservice",
+      "expressService": "Expressservice",
+      "partnerWerden": "Partner worden",
+      "serienproduktion": "Serieproductie",
+      "produktEntwicklung": "Productontwikkeling",
+      "individuelleAnfrage": "Individuele aanvraag"
+    }
+  },
+  "portfolio": {
+    "heading": "Additieve Productie: Van Reserveonderdelen tot 3D-geprinte Gereedschappen",
+    "subheading": "Onze diensten in één oogopslag",
+    "wasFuerDich": "Wat wij voor u doen",
+    "praxisbeispiel": "Praktijkvoorbeeld",
+    "sections": {
+      "nachfertigung": {
+        "title": "Reproductie",
+        "description": "Wij reproduceren nauwkeurig niet meer verkrijgbare onderdelen – van eenvoudige behuizingsdelen tot complexe mechanica.",
+        "example": "Geleidingsrail van een keukenlade – gescand van het origineel en gereproduceerd via SLA-proces."
+      },
+      "rapidPrototyping": {
+        "title": "Rapid Prototyping",
+        "description": "Van idee tot functioneel prototype in de kortste tijd. Ideaal voor productontwikkeling en testen.",
+        "example": "Ontwikkeling van een nieuw behuizingsontwerp voor een medisch apparaat."
+      },
+      "kleinserie": {
+        "title": "Flexibele Kleinserieproductie",
+        "description": "Kostenefficiënte productie van kleine series zonder gereedschapskosten. Ideaal voor 1-500 stuks.",
+        "example": "Productie van 50 beugels voor een machinefabrikant – just in time geleverd."
+      },
+      "vorrichtungen": {
+        "title": "Productie van Hulpmiddelen",
+        "description": "Individuele productiehulpmiddelen, beugels en mallen voor uw productie.",
+        "example": "Montagehulp voor een automotive productielijn."
+      }
+    }
+  },
+  "material": {
+    "heading": "Kunststoffen voor veelzijdige toepassingen",
+    "subheading": "Het juiste materiaal voor uw project",
+    "verfahren": "Proces",
+    "vorteile": "Voordelen:",
+    "geeignetFuer": "Geschikt voor:",
+    "materials": {
+      "nylonPA12": {
+        "title": "Nylon PA12 – De duurzame alleskunner",
+        "verfahren": "SLS (Selectief Lasersinteren)",
+        "vorteile": "Nylon PA12 is een echt multitalent in 3D printen. Het biedt een uitstekende balans van stabiliteit, flexibiliteit en detailnauwkeurigheid. De geprinte delen zijn belastbaar, duurzaam en functioneel.",
+        "geeignetFuer": [
+          "Nauwkeurige tandwielen",
+          "Bevestigingsclips voor planken of kabels",
+          "Nauwkeurige adapters voor huishoudapparaten"
+        ]
+      },
+      "pla": {
+        "title": "PLA – Duurzaam, nauwkeurig en makkelijk te verwerken",
+        "verfahren": "FDM (Fused Deposition Modeling)",
+        "vorteile": "PLA is een biologisch afbreekbaar polymeer van hernieuwbare grondstoffen. Makkelijk te verwerken, geringe krimp, beschikbaar in talloze kleuren.",
+        "geeignetFuer": [
+          "Decoratieve vazen, schalen of bloempotten",
+          "Naamplaatjes of deurplaatjes",
+          "DIY-cadeauideeën zoals gepersonaliseerde houders"
+        ]
+      },
+      "petg": {
+        "title": "PETG – Het robuuste alles-in-één compromis",
+        "verfahren": "FDM (Fused Deposition Modeling)",
+        "vorteile": "PETG combineert de eenvoudige verwerking van PLA met de hogere weerstand van ABS. Vochtbestendig en temperatuurstabiel tot ca. 70–80 °C.",
+        "geeignetFuer": [
+          "Behuizingen voor elektronische apparaten",
+          "Waterdichte containers",
+          "Vervangingsonderdelen voor huishoudapparaten"
+        ]
+      },
+      "asa": {
+        "title": "ASA – UV-bestendig en weerbestendig",
+        "verfahren": "FDM (Fused Deposition Modeling)",
+        "vorteile": "ASA is speciaal ontwikkeld voor buitengebruik. UV-bestendig, weerbestendig en stabiel bij sterke zonnestraling.",
+        "geeignetFuer": [
+          "Buitenverlichting behuizingen",
+          "Auto-accessoires of buitenspiegels",
+          "Tuingereedschap"
+        ]
+      },
+      "tpu": {
+        "title": "TPU – Flexibel, elastisch, schokdempend",
+        "verfahren": "FDM / SLS",
+        "vorteile": "TPU is een rubberachtig filament met hoge flexibiliteit, scheursterkte en slijtvastheid. Ideaal voor schokabsorberende onderdelen.",
+        "geeignetFuer": [
+          "Beschermhoesjes voor smartphones",
+          "Afdichtingsringen of flexibele verbindingsstukken",
+          "Schoenzolen of handgrepen"
+        ]
+      },
+      "resin": {
+        "title": "Resin – Hoogste detailnauwkeurigheid",
+        "verfahren": "SLA / DLP",
+        "vorteile": "Resin-prints worden gekenmerkt door extreme oppervlaktekwaliteit en detailnauwkeurigheid. Ideaal voor fijne modellen en prototypes.",
+        "geeignetFuer": [
+          "Sieraden en modelonderdelen",
+          "Tandheelkundige modellen",
+          "Zeer gedetailleerde prototypes"
+        ]
+      }
+    }
+  },
+  "wie3dDruck": {
+    "heading": "Hoe werkt 3D printen?",
+    "subheading": "De basisprincipes uitgelegd",
+    "intro": "3D printen, ook wel additieve productie genoemd, is een proces waarbij driedimensionale objecten laag voor laag worden opgebouwd vanuit een digitaal ontwerp.",
+    "sections": {
+      "fdm": {
+        "title": "FDM – Fused Deposition Modeling",
+        "description": "Het meest gebruikte 3D printproces. Een kunststofdraad wordt verhit en laag voor laag aangebracht."
+      },
+      "sls": {
+        "title": "SLS – Selectief Lasersinteren",
+        "description": "Hoogprecisie proces voor complexe geometrieën. Een laser sintert kunststofpoeder laag voor laag samen."
+      },
+      "sla": {
+        "title": "SLA – Stereolithografie",
+        "description": "Een UV-laser hardt vloeibaar kunsthars uit. Hoogste oppervlaktekwaliteit en detailnauwkeurigheid."
+      }
+    }
+  },
+  "medizintechnik": {
+    "heading": "3D Printen voor de Medische Technologie",
+    "subheading": "Precisie die levens verbetert",
+    "intro": "Elk medisch apparaat is anders – en daar reageren wij precies op met onze individuele reserveonderdelenservice.",
+    "sections": {
+      "kosteneffizienz": {
+        "title": "Kostenefficiëntie",
+        "description": "Het repareren van medische apparaten loont – vooral wanneer reserveonderdelen niet meer beschikbaar zijn bij de fabrikant."
+      },
+      "nachhaltigkeit": {
+        "title": "Duurzaamheid",
+        "description": "Repareren in plaats van weggooien – dit principe wordt steeds belangrijker in de medische technologie."
+      }
+    },
+    "cta": "Nu Aanvragen"
+  },
+  "nachhaltigkeit": {
+    "heading": "Duurzaamheid ontmoet Innovatie",
+    "intro": "In een wereld die steeds meer op zoek is naar oplossingen, staat 3D printen vooraan in de duurzame revolutie.",
+    "sections": {
+      "reparieren": {
+        "title": "Repareren in plaats van weggooien: De sleutel tot duurzaamheid",
+        "warum": "Waarom 3D printen en duurzaamheid hand in hand gaan",
+        "description": "3D printen transformeert onze manier van denken, ontwerpen en produceren. Door materiaal alleen toe te voegen waar het nodig is, minimaliseren wij afval."
+      },
+      "kreislauf": {
+        "title": "Circulaire economie door 3D printen",
+        "description": "Wij ondersteunen een circulaire economie door defecte onderdelen te repareren in plaats van ze weg te gooien."
+      }
+    }
+  },
+  "wald": {
+    "heading": "Wij planten een woud – doet u mee?",
+    "subheading": "Missie Duurzaamheid",
+    "description": "Voor elk tweede besteld reserveonderdeel planten wij samen met PLANT-MY-TREE een boom. U wordt gecertificeerd boompleeouder met eigen certificaat!",
+    "partnership": "Onze samenwerking met PLANT-MY-TREE",
+    "partnershipDesc": "PLANT-MY-TREE is een gecertificeerde organisatie die duurzame herbebossingsprojecten uitvoert.",
+    "cta": "Nu een boom planten"
+  },
+  "versandanleitung": {
+    "heading": "Verzendgids",
+    "subheading": "Hoe u uw onderdeel naar ons verzendt",
+    "intro": "Om ervoor te zorgen dat uw onderdeel veilig aankomt en snel kan worden verwerkt, volgt u deze verpakkingsinstructies.",
+    "steps": {
+      "1": {
+        "number": "01",
+        "title": "Uw onderdeel reinigen",
+        "description": "Zorg ervoor dat uw onderdeel schoon is voor verzending. Vuil of vet kan de scankwaliteit beïnvloeden."
+      },
+      "2": {
+        "number": "02",
+        "title": "Veilig inpakken",
+        "description": "Wikkel uw onderdeel in noppenfolie of zacht materiaal. Plaats het in een stevige doos met voldoende opvulling."
+      },
+      "3": {
+        "number": "03",
+        "title": "Gebruik het meegeleverde etiket",
+        "description": "Na orderbevestiging ontvangt u per e-mail een verzekerd verzendetiket. Print het uit en bevestig het aan uw pakket."
+      },
+      "4": {
+        "number": "04",
+        "title": "Inleveren bij een pakketpunt",
+        "description": "Lever uw pakket in bij het dichtstbijzijnde pakketpunt. Bewaar het ontvangstbewijs voor tracking."
+      }
+    },
+    "tipsHeading": "Verpakkingstips",
+    "tips": [
+      "Gebruik een doos die aan alle kanten minstens 5 cm groter is dan het onderdeel",
+      "Vul lege ruimtes op met gekreukeld papier of schuimvlokken",
+      "Markeer breekbare onderdelen duidelijk als BREEKBAAR",
+      "Voeg een notitie met uw ordernummer toe in het pakket"
+    ],
+    "cta": "Nu Aanvragen"
+  },
+  "faq": {
+    "heading": "Veelgestelde Vragen",
+    "searchPlaceholder": "Zoekt u iets?",
+    "categories": {
+      "allgemein": "Algemeen",
+      "reparatur": "Reparatie & Productie",
+      "versand": "Verzending",
+      "unternehmen": "Voor Bedrijven"
+    },
+    "allgemein": [
+      {
+        "question": "Wanneer is deze service interessant voor mij?",
+        "answer": "Onze service is precies geschikt voor u wanneer:\n• De fabrikant geen afzonderlijke reserveonderdelen (meer) verkoopt\n• Uw onderdeel gebroken of gebarsten is\n• Er een hoek ontbreekt\n• Het anderszins kapot is, bijvoorbeeld een draad is versleten\n• Een van meerdere onderdelen is verdwenen\n• U een onderdeel wilt aanpassen"
+      },
+      {
+        "question": "Hoe wordt mijn reserveonderdeel gemaakt met 3D printen?",
+        "answer": "Ons proces is eenvoudig en transparant: U dient een aanvraag in, stuurt ons uw kapotte onderdeel, wij scannen, repareren en printen het 3D nieuw – en sturen uw reserveonderdeel daarna verzekerd terug."
+      },
+      {
+        "question": "Hoe lang duurt het voordat ik mijn reserveonderdeel ontvang?",
+        "answer": "Van uw aanvraag tot het vasthouden van uw klare reserveonderdeel duurt het gemiddeld 1-2 weken. Als het sneller moet, bieden wij onze Expressservice aan!"
+      },
+      {
+        "question": "Hoeveel kopieën kan ik bestellen?",
+        "answer": "U kunt zoveel kopieën bestellen als u wilt! Wij slaan het bestand van uw reserveonderdeel intern voor u op!"
+      },
+      {
+        "question": "Wat als ik later hetzelfde onderdeel nodig heb?",
+        "answer": "Wij bewaren het 3D printbestand van uw reserveonderdeel voor u en u kunt altijd nabestellen."
+      },
+      {
+        "question": "Welke informatie heeft u van mij nodig?",
+        "answer": "Alle relevante informatie vragen wij op in ons reserveonderdeelformulier."
+      },
+      {
+        "question": "Ik heb meer hulp nodig of heb verdere vragen.",
+        "answer": "Geen probleem, stuur ons gewoon een aanvraag met alle details die u nog onduidelijk zijn!"
+      }
+    ],
+    "reparatur": [
+      {
+        "question": "Welke materialen kunt u printen?",
+        "answer": "Wij printen in: Nylon PA12 (SLS), PLA, PETG, ASA, TPU (FDM) en Resin (SLA/DLP)."
+      },
+      {
+        "question": "Hoe groot kan het onderdeel zijn?",
+        "answer": "S (tot 5cm), M (tot 10cm), L (tot 16cm) en EXTRA voor bijzonder grote onderdelen."
+      },
+      {
+        "question": "Kan ik ook metalen onderdelen laten printen?",
+        "answer": "Ja, metaalprinten is mogelijk via ons SLM-proces als extra optie."
+      }
+    ],
+    "versand": [
+      {
+        "question": "Hoe werkt de verzending van mijn onderdeel?",
+        "answer": "Na orderbevestiging ontvangt u per e-mail een verzekerd verzendetiket."
+      },
+      {
+        "question": "Zijn verzendkosten inbegrepen in de prijs?",
+        "answer": "Ja! In onze pakketten is het verzekerde heen- en retourvervoer inbegrepen."
+      },
+      {
+        "question": "Naar welke landen verzendt u?",
+        "answer": "Wij verzenden binnen Duitsland en naar geselecteerde EU-landen."
+      }
+    ],
+    "unternehmen": [
+      {
+        "question": "Biedt u volumekortingen aan?",
+        "answer": "Ja, voor kleinserieproductie en grotere aantallen bieden wij aantrekkelijke staffelprijzen."
+      },
+      {
+        "question": "Kan ik een NDA afsluiten?",
+        "answer": "Uiteraard. Wij behandelen alle klantgegevens vertrouwelijk."
+      },
+      {
+        "question": "Hoe snel kunnen expressopdrachten worden verwerkt?",
+        "answer": "Met onze Expressservice zijn levertijden van 3-5 werkdagen mogelijk."
+      }
+    ]
+  },
+  "footer": {
+    "newsletter": {
+      "heading": "Aanmelden voor nieuwsbrief & voordelen veiligstellen",
+      "placeholder": "E-mail *",
+      "consent": "Aanmelden voor nieuwsbrief & voordelen veiligstellen *",
+      "submit": "Verzenden"
+    },
+    "links": {
+      "support": "Ondersteuning",
+      "impressum": "Impressum",
+      "datenschutz": "Privacybeleid",
+      "agb": "Algemene Voorwaarden",
+      "widerruf": "Herroepingsrecht"
+    },
+    "copyright": "© 2025 Ersatzteildrucken.de"
+  },
+  "meta": {
+    "title": "Ersatzteildrucken.de – 3D Geprinte Reserveonderdelen",
+    "description": "Wij scannen defecte componenten, repareren ze digitaal & produceren precieze 3D prints. Perfect voor reserveonderdelen die niet meer beschikbaar zijn – nu aanvragen!"
+  }
+}

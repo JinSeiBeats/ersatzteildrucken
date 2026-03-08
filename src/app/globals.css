@@ -1,0 +1,74 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy-950: #06131f;
+  --color-navy-900: #0d2137;
+  --color-navy-800: #122a47;
+  --color-navy-700: #1a3a5f;
+  --color-navy-600: #1e4470;
+  --color-navy-500: #245280;
+
+  --color-orange-600: #c8520e;
+  --color-orange-500: #e8611a;
+  --color-orange-400: #f47920;
+  --color-orange-300: #f89a50;
+
+  --color-blue-light-200: #c8ddf0;
+  --color-blue-light-100: #ddeaf8;
+  --color-blue-light-50: #e8f0fe;
+
+  --color-cream-100: #fdf6ef;
+  --color-cream-50: #fff8f0;
+
+  --font-sans: "Inter", "system-ui", sans-serif;
+  --font-display: "Space Grotesk", "system-ui", sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-navy-900 text-white antialiased;
+    font-family: var(--font-sans);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+  }
+}
+
+@layer components {
+  .btn-orange {
+    @apply bg-orange-500 hover:bg-orange-600 text-white font-bold py-4 px-8 rounded-full transition-all duration-200 inline-block text-center cursor-pointer;
+  }
+
+  .btn-outline-orange {
+    @apply border-2 border-orange-500 text-orange-500 hover:bg-orange-500 hover:text-white font-bold py-3 px-6 rounded-full transition-all duration-200 inline-block text-center cursor-pointer;
+  }
+
+  .card-white {
+    @apply bg-white text-navy-900 rounded-2xl p-6;
+  }
+
+  .card-blue {
+    @apply bg-blue-light-200 text-navy-900 rounded-2xl p-6;
+  }
+
+  .card-orange {
+    @apply bg-orange-500 text-white rounded-2xl p-6;
+  }
+
+  .card-navy {
+    @apply bg-navy-800 text-white rounded-2xl p-6;
+  }
+
+  .section-cream {
+    @apply bg-cream-100;
+  }
+
+  .section-navy {
+    @apply bg-navy-900;
+  }
+}

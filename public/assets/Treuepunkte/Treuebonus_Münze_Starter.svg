@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Ebene_1" data-name="Ebene 1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 400 400">
+  <defs>
+    <style>
+      .cls-1 {
+        filter: url(#drop-shadow-4);
+      }
+
+      .cls-2 {
+        fill: url(#Unbenannter_Verlauf_74-2);
+      }
+
+      .cls-3 {
+        fill: url(#Unbenannter_Verlauf_74-3);
+      }
+
+      .cls-4 {
+        fill: url(#Unbenannter_Verlauf_68-2);
+      }
+
+      .cls-5 {
+        fill: url(#Unbenannter_Verlauf_62);
+      }
+
+      .cls-6 {
+        fill: url(#Unbenannter_Verlauf_68);
+      }
+
+      .cls-7 {
+        fill: url(#Unbenannter_Verlauf_84);
+      }
+
+      .cls-8 {
+        fill: url(#Unbenannter_Verlauf_82);
+      }
+
+      .cls-9 {
+        fill: url(#Unbenannter_Verlauf_74);
+      }
+    </style>
+    <linearGradient id="Unbenannter_Verlauf_84" data-name="Unbenannter Verlauf 84" x1="27.78" y1="200.51" x2="372.22" y2="200.51" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#b2b2b2"/>
+      <stop offset="1" stop-color="#706f6f"/>
+    </linearGradient>
+    <linearGradient id="Unbenannter_Verlauf_82" data-name="Unbenannter Verlauf 82" x1="51.93" y1="146.62" x2="348.07" y2="254.4" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#dadada"/>
+      <stop offset=".73" stop-color="#9d9d9c"/>
+    </linearGradient>
+    <filter id="drop-shadow-4" x="81.96" y="66.12" width="244.08" height="278.88" filterUnits="userSpaceOnUse">
+      <feOffset dx="4" dy="5"/>
+      <feGaussianBlur result="blur" stdDeviation="3"/>
+      <feFlood flood-color="#878787" flood-opacity=".7"/>
+      <feComposite in2="blur" operator="in"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+    <linearGradient id="Unbenannter_Verlauf_62" data-name="Unbenannter Verlauf 62" x1="87.16" y1="200.51" x2="312.84" y2="200.51" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#878787"/>
+      <stop offset="1" stop-color="#575756"/>
+    </linearGradient>
+    <linearGradient id="Unbenannter_Verlauf_74" data-name="Unbenannter Verlauf 74" x1="129.48" y1="200.51" x2="270.52" y2="200.51" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#dadada"/>
+      <stop offset="0" stop-color="#b2b2b2"/>
+      <stop offset="1" stop-color="#878787"/>
+    </linearGradient>
+    <linearGradient id="Unbenannter_Verlauf_68" data-name="Unbenannter Verlauf 68" x1="171.8" y1="200.51" x2="228.22" y2="200.51" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#878787"/>
+      <stop offset="1" stop-color="#575756"/>
+    </linearGradient>
+    <linearGradient id="Unbenannter_Verlauf_68-2" data-name="Unbenannter Verlauf 68" x1="129.48" y1="220.87" x2="200.01" y2="220.87" xlink:href="#Unbenannter_Verlauf_68"/>
+    <linearGradient id="Unbenannter_Verlauf_74-2" data-name="Unbenannter Verlauf 74" x1="171.8" y1="208.65" x2="200.01" y2="208.65" xlink:href="#Unbenannter_Verlauf_74"/>
+    <linearGradient id="Unbenannter_Verlauf_74-3" data-name="Unbenannter Verlauf 74" x1="87.16" y1="233.08" x2="200.01" y2="233.08" xlink:href="#Unbenannter_Verlauf_74"/>
+  </defs>
+  <circle class="cls-7" cx="200" cy="200.51" r="172.22"/>
+  <circle class="cls-8" cx="200" cy="200.51" r="157.53"/>
+  <g class="cls-1">
+    <polygon class="cls-5" points="312.84 135.36 312.84 265.66 200.01 330.8 200.01 200.51 171.8 184.22 87.16 135.36 200.01 70.22 312.84 135.36"/>
+    <polygon class="cls-9" points="270.52 159.79 270.52 241.23 200.01 281.94 200.01 200.51 171.8 184.22 129.48 159.79 200.01 119.08 270.52 159.79"/>
+    <polygon class="cls-6" points="228.22 184.22 228.22 216.8 200.01 233.08 200.01 200.51 171.8 184.22 200.01 167.94 228.22 184.22"/>
+    <polygon class="cls-4" points="200.01 233.08 200.01 281.94 129.48 241.23 129.48 159.79 171.8 184.22 171.8 216.8 200.01 233.08"/>
+    <polygon class="cls-2" points="200.01 200.51 200.01 233.08 171.8 216.8 171.8 184.22 200.01 200.51"/>
+    <polygon class="cls-3" points="200.01 281.94 200.01 330.8 87.16 265.66 87.16 135.36 129.48 159.79 129.48 241.23 200.01 281.94"/>
+  </g>
+</svg>

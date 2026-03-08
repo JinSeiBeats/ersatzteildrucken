@@ -1,0 +1,712 @@
+{
+  "nav": {
+    "privatkundenloesung": "Privatkundenlösung",
+    "fuerUnternehmen": "Für Unternehmen",
+    "materialTechnik": "Material & Technik",
+    "hilfeInfo": "Hilfe & Info",
+    "anmelden": "Anmelden",
+    "dropdown": {
+      "prozess": "So funktioniert's",
+      "anfrage": "Ersatzteilformular",
+      "treueprogramm": "Treueprogramm",
+      "geschenkkarte": "Geschenkkarte",
+      "prozessUnternehmen": "Prozess",
+      "anfrageformularUnternehmen": "Anfrageformular",
+      "portfolio": "Portfolio",
+      "medizintechnik": "Medizintechnik",
+      "material": "Material",
+      "wie3dDruckFunktioniert": "Wie 3D-Druck funktioniert",
+      "faq": "FAQ",
+      "nachhaltigkeit": "Nachhaltigkeit",
+      "wald": "Wald",
+      "versandanleitung": "Versandanleitung"
+    }
+  },
+  "hero": {
+    "badge": "Ersatzteil nicht mehr verfügbar?",
+    "heading": "Wir rekonstruieren individuelle Ersatzteile mit",
+    "headingHighlight": "CT-Scan & 3D Druck",
+    "cta": "Jetzt Anfragen"
+  },
+  "process": {
+    "heading": "So funktioniert's",
+    "subheading": "In wenigen Schritten zu Deinem fertigen Ersatzteil!",
+    "vollstaendigerProzess": "Vollständiger Prozess",
+    "steps": {
+      "1": {
+        "number": "01",
+        "title": "Anfrage & Paketauswahl",
+        "description": "Schicke uns eine Anfrage für Dein Ersatzteilprojekt. Unser Team berät Dich und empfiehlt Dir ein passendes Paket!"
+      },
+      "2": {
+        "number": "02",
+        "title": "Kaputtes Teil einsenden",
+        "description": "Du erhältst Dein versichertes Versandlabel mit Sendungsverfolgung per Mail. Bitte stelle sicher, dass Dein Teil für den 3D-Scan sauber ist."
+      },
+      "3": {
+        "number": "03",
+        "title": "3D Scan & Reparatur",
+        "description": "Dein Teil wird gescannt und digitalisiert. Falls notwendig optimieren wir Dein Teil mit der digitaler Reparatur. Anschließend wird es für den 3D Druck vorbereitet."
+      },
+      "4": {
+        "number": "04",
+        "title": "3D Druck",
+        "description": "Passend an Deine Anforderungen wird Dein Ersatzteil im zuvor empfohlenen Verfahren und Material 3D gedruckt."
+      },
+      "5": {
+        "number": "05",
+        "title": "Qualitätskontrolle & Versand",
+        "description": "Jedes Ersatzteil durchläuft eine gründliche Qualitätskontrolle bevor es sicher verpackt und versichert zurückgeschickt wird."
+      }
+    }
+  },
+  "testimonials": {
+    "heading": "Was unsere Kunden sagen",
+    "rating": "4,88 Hervorragend",
+    "items": [
+      {
+        "name": "Stefan J.",
+        "date": "vor 3 Stunden",
+        "rating": 5,
+        "text": "Gute Beratung Sehr guter Telefonservice. Termintreue."
+      },
+      {
+        "name": "Kunde",
+        "date": "7.2.2026",
+        "rating": 5,
+        "text": "Perfekter Service. Das ist der perfekte Service für jemanden, der ein Teil nicht mehr bekommt."
+      },
+      {
+        "name": "Kunde",
+        "date": "23.1.2026",
+        "rating": 5,
+        "text": "Perfekte Kopie!!! Die angefertigte Kopie eines recht filigranen Teils ist wertig und stimmt zu 100% mit dem Original überein."
+      },
+      {
+        "name": "Jens A.",
+        "date": "21.7.2025",
+        "rating": 5,
+        "text": "Unkomplizierte und kompetente Kommunikation. Das gedruckte Scharnier für eine Glasschranktür sitzt perfekt."
+      },
+      {
+        "name": "Kunde",
+        "date": "10.7.2025",
+        "rating": 5,
+        "text": "Jedes Mal wieder zuverlässig! Nachfertigung einer komplexen Komponente in höchster Qualität."
+      }
+    ]
+  },
+  "gallery": {
+    "heading": "Ersatzteilgalerie",
+    "subheading": "Echte Projekte, echte Lösungen",
+    "ourSolution": "Unsere Lösung:",
+    "items": {
+      "kitchen": {
+        "title": "Ersatzteil für Deine Küche",
+        "description": "Hier war die Führungsschiene gebrochen und Ersatzteile längst vergriffen. Damit der Schrank erhalten bleiben konnte, haben wir das Bauteil reproduziert.",
+        "solution": "Digitale Reparatur und SLA-Druck aus ABS-ähnlichem Kunstharz.",
+        "tag": "SLA · Küche"
+      },
+      "boat": {
+        "title": "Ersatzteil für Dein Boot",
+        "description": "Endkappe für den Großbaum eines Segelboots. SLS-Druck (Nylon PA12) für hohe Widerstandsfähigkeit.",
+        "solution": "SLS-Druck in Nylon PA12 für maximale Stabilität.",
+        "tag": "SLS · Boot"
+      },
+      "bike": {
+        "title": "Ersatzteil für Deinen Fahrradträger",
+        "description": "Verriegelung des Trägers per Reverse Engineering rekonstruiert. SLA-Druck (ABS-like Resin).",
+        "solution": "Reverse Engineering und SLA-Druck für eine passgenaue Rekonstruktion.",
+        "tag": "SLA · Fahrrad"
+      },
+      "rv": {
+        "title": "Ersatzteil für Dein Wohnmobil",
+        "description": "Drei Einzelteile digital zu einem massiven Bauteil verschmolzen. SLA-Druck (Kunstharz).",
+        "solution": "Drei separate Teile wurden digital zu einem einzigen stabilen Bauteil zusammengeführt.",
+        "tag": "SLA · Wohnmobil"
+      },
+      "garden": {
+        "title": "Ersatzteil für Deinen Garten",
+        "description": "Spannradknopf per CT-Röntgentomograph gescannt. SLS-Druck in Nylon (PA12).",
+        "solution": "CT-Scan und SLS-Druck in robustem Nylon.",
+        "tag": "SLS · Garten"
+      }
+    }
+  },
+  "requestForm": {
+    "heading": "Anfrageformular",
+    "subheading": "Was trifft auf Dich zu?",
+    "customerType": {
+      "business": "Geschäftskunde",
+      "private": "Privatkunde"
+    },
+    "options": {
+      "intact": {
+        "title": "Mein Teil ist heile",
+        "description": "1:1 Kopie",
+        "subtitle": "1:1 Kopie"
+      },
+      "broken": {
+        "title": "Mein Teil ist kaputt",
+        "description": "Reparaturservice",
+        "subtitle": "Reparaturservice"
+      },
+      "lost": {
+        "title": "Mein Teil ist verloren gegangen",
+        "description": "Rekonstruktion",
+        "subtitle": "Rekonstruktion"
+      }
+    },
+    "cta": "Jetzt Anfragen",
+    "phone": "Du telefonierst lieber? Schreibe uns auf WhatsApp oder ruf direkt an!"
+  },
+  "packages": {
+    "heading": "Servicepakete & Treuepunkte",
+    "tabs": {
+      "s": "S",
+      "m": "M",
+      "l": "L",
+      "extra": "EXTRA"
+    },
+    "goTo": "Zu Paket",
+    "included": "Was ist drin?",
+    "extras": "Zusatzoptionen",
+    "s": {
+      "title": "S Paket",
+      "subtitle": "Für Teile bis zu einer Größe von",
+      "size": "5 cm",
+      "included": [
+        "Persönliche Beratung",
+        "1:1 Kopie im 3D Druckverfahren SLS oder FDM",
+        "3D Scanprozess",
+        "Angebot für mehr als 1 Kopie"
+      ],
+      "extras": [
+        "Digitale Reparatur (für beschädigte Teile)",
+        "SLA (Resindruck), SLM auf Anfrage (Metalldruck)"
+      ],
+      "cta": "Jetzt anfragen"
+    },
+    "m": {
+      "title": "M Paket",
+      "subtitle": "Für Teile bis zu einer Größe von",
+      "size": "10 cm",
+      "included": [
+        "Persönliche Beratung",
+        "1:1 Kopie im 3D Druckverfahren SLS oder FDM",
+        "3D Scanprozess",
+        "Angebot für mehr als 1 Kopie"
+      ],
+      "extras": [
+        "Digitale Reparatur (für beschädigte Teile)",
+        "SLA (Resindruck), SLM auf Anfrage (Metalldruck)"
+      ],
+      "cta": "Jetzt anfragen"
+    },
+    "l": {
+      "title": "L Paket",
+      "subtitle": "Für Teile bis zu einer Größe von",
+      "size": "16 cm",
+      "included": [
+        "Persönliche Beratung",
+        "1:1 Kopie im 3D Druckverfahren SLS oder FDM",
+        "3D Scanprozess",
+        "Angebot für mehr als 1 Kopie"
+      ],
+      "extras": [
+        "Digitale Reparatur (für beschädigte Teile)",
+        "SLA (Resindruck), SLM auf Anfrage (Metalldruck)"
+      ],
+      "cta": "Jetzt anfragen"
+    },
+    "extra": {
+      "title": "EXTRA Paket",
+      "subtitle": "Für besonders große oder komplexe Teile",
+      "size": "",
+      "included": [
+        "Persönliche Beratung",
+        "1:1 Kopie im 3D Druckverfahren SLS oder FDM",
+        "3D Scanprozess",
+        "Angebot für mehr als 1 Kopie",
+        "CT-Scan für komplexe Geometrien"
+      ],
+      "extras": [
+        "Digitale Reparatur (für beschädigte Teile)",
+        "SLA (Resindruck), SLM auf Anfrage (Metalldruck)"
+      ],
+      "cta": "Jetzt anfragen"
+    }
+  },
+  "loyalty": {
+    "heading": "Treuepunkte",
+    "subheading": "Punkte sammeln und Prämien erhalten",
+    "cta": "Mitglied werden",
+    "description": "Lade Freunde ein oder bestelle Ersatzteile, um Punkte für Rabatte zu sammeln!",
+    "tree": "Für jedes 2. Ersatzteil pflanzen wir einen Baum. Wir übernehmen das Einpflanzen, du wirst zertifizierter Baumpate mit eigener Urkunde!",
+    "programLink": "Sichere dir jetzt deine Prämien – Hier erfährst du mehr",
+    "programBtn": "Zum Programm",
+    "steps": {
+      "1": {
+        "number": "01",
+        "title": "Registrieren",
+        "description": "Jetzt als Mitglied registrieren, um am Treueprogramm teilzunehmen."
+      },
+      "2": {
+        "number": "02",
+        "title": "Punkte sammeln",
+        "description": "1 Bestellung = 1 Punkt\n1 Freund einladen = 1 Punkt\n*für die erste Bestellung des Freundes"
+      },
+      "3": {
+        "number": "03",
+        "title": "Prämien erhalten",
+        "description": "Löse Punkte für verschiedene Rabatte ein & erhalte Prämien für das Erreichen der Meilensteine"
+      }
+    },
+    "programStufen": "Programmstufen",
+    "programStuferSub": "Jetzt Pakete kaufen und Punkte erhalten!"
+  },
+  "giftCard": {
+    "heading": "Geschenkkarte",
+    "price": "10 €",
+    "description": "Schenke Deinen Liebsten eine Reparatur!",
+    "note": "Achtung! Hierbei handelt es sich um einen elektronischen Gutschein!",
+    "pdfNote": "PDFs zum ausdrucken als Geschenkekarte stehen zur Verfügung.",
+    "amount": "Betrag",
+    "quantity": "Stückzahl",
+    "forWhom": "Für wen ist die Geschenkkarte?",
+    "forOther": "Für eine andere Person",
+    "forSelf": "Für mich selbst",
+    "recipientEmail": "E-Mail-Adresse des Empfängers *",
+    "recipientName": "Name des Empfängers",
+    "validity": "Die Geschenkkarte läuft 24 Monate nach dem Kauf ab.",
+    "otherAmount": "Anderer Betrag",
+    "cta": "Kaufen"
+  },
+  "prozess": {
+    "heading": "Wie funktioniert der Bestellprozess?",
+    "subheading": "In 8 einfachen Schritten zu Deinem fertigen Ersatzteil",
+    "steps": {
+      "1": {
+        "number": "1.",
+        "title": "Deine Anfrage",
+        "description": "Starte Deinen Prozess mit einer Anfrage über unser Anfrageformular. Lade Fotos hoch und beschreibe Dein Problem. Erhalte innerhalb von 24h eine Rückmeldung.",
+        "benefits": []
+      },
+      "2": {
+        "number": "2.",
+        "title": "Angebot & Beratung",
+        "description": "Wir überprüfen deine Anfrage und erstellen Dir ein maßgeschneidertes Angebot. Bei Bedarf beraten wir Dich telefonisch oder per E-Mail.",
+        "benefits": []
+      },
+      "3": {
+        "number": "3.",
+        "title": "Versand Deines Bauteils",
+        "description": "Schicke uns Dein defektes Teil zu. Dein Versandlabel für den versicherten Versand bekommst du von uns.",
+        "benefits": [
+          "Versicherter Hin- und Rückversand (Im Paketkauf enthalten)",
+          "Tracking für Dein Paket"
+        ]
+      },
+      "4": {
+        "number": "4.",
+        "title": "3D Scanning",
+        "description": "Mit modernster 3D-Scan-Technologie erfassen wir Dein Ersatzteil bis ins kleinste Detail.",
+        "benefits": [
+          "Kein eigenes 3D-Modell erforderlich",
+          "Extrem präzise Scans",
+          "Erfassung komplexer Geometrien"
+        ]
+      },
+      "5": {
+        "number": "5.",
+        "title": "Digitale Reparatur",
+        "description": "Falls Dein Teil beschädigt ist, reparieren wir es digital: fehlende Bereiche werden rekonstruiert und optimiert.",
+        "benefits": [
+          "Fehlende Teile werden ergänzt",
+          "Geometrien werden optimiert"
+        ]
+      },
+      "6": {
+        "number": "6.",
+        "title": "CAD-Konstruktion",
+        "description": "Auf Basis des Scans erstellen unsere Ingenieure ein präzises CAD-Modell Deines Ersatzteils.",
+        "benefits": []
+      },
+      "7": {
+        "number": "7.",
+        "title": "3D Druck",
+        "description": "Passend an Deine Anforderungen wird Dein Ersatzteil im zuvor empfohlenen Verfahren und Material 3D gedruckt.",
+        "benefits": []
+      },
+      "8": {
+        "number": "8.",
+        "title": "Lieferung und Abschluss",
+        "description": "Dein fertiges Ersatzteil wird sorgfältig verpackt und versichert an Dich zurückgeschickt.",
+        "benefits": [
+          "Versicherter Versand",
+          "Datei wird gespeichert für Nachbestellungen"
+        ]
+      }
+    },
+    "whyUs": "Warum solltest Du Dich für Ersatzteildrucken.de entscheiden?",
+    "benefits": [
+      "Modernste 3D-Scan-Technologie",
+      "Erfahrene Ingenieure",
+      "Versicherter Versand",
+      "Kurze Lieferzeiten – im Schnitt 1-2 Wochen",
+      "Nachbestellungen jederzeit möglich",
+      "Faire und transparente Preise"
+    ]
+  },
+  "prozessUnternehmen": {
+    "heading": "Wie läuft der Prozess für Unternehmen ab?",
+    "subheading": "Professioneller Service für Geschäftskunden",
+    "cta": "Jetzt anfragen",
+    "steps": {
+      "1": {
+        "number": "1.",
+        "title": "Anfrage stellen",
+        "description": "Kontaktieren Sie uns über unser Unternehmensformular mit Ihren spezifischen Anforderungen."
+      },
+      "2": {
+        "number": "2.",
+        "title": "Beratungsgespräch",
+        "description": "Wir analysieren Ihre Anforderungen und erstellen ein maßgeschneidertes Angebot."
+      },
+      "3": {
+        "number": "3.",
+        "title": "Bauteil einsenden",
+        "description": "Sie senden uns Ihr Bauteil zu. Wir übernehmen den versicherten Versand."
+      },
+      "4": {
+        "number": "4.",
+        "title": "3D Scanning",
+        "description": "Hochpräzises 3D-Scanning Ihres Bauteils mit modernster Technologie."
+      },
+      "5": {
+        "number": "5.",
+        "title": "Digitale Reparatur / CAD",
+        "description": "Rekonstruktion und Optimierung des Bauteils für den 3D-Druck."
+      },
+      "6": {
+        "number": "6.",
+        "title": "Prototyp & Freigabe",
+        "description": "Wir fertigen einen Prototyp und holen Ihre Freigabe ein."
+      },
+      "7": {
+        "number": "7.",
+        "title": "Produktion",
+        "description": "Serienfertigung Ihrer Teile in der gewünschten Stückzahl."
+      },
+      "8": {
+        "number": "8.",
+        "title": "Lieferung",
+        "description": "Pünktliche Lieferung mit vollständiger Dokumentation."
+      }
+    }
+  },
+  "anfrageUnternehmen": {
+    "heading": "Anfrageformular für Unternehmen",
+    "subheading": "Womit können wir Dir helfen?",
+    "services": {
+      "ersatzteilservice": "Ersatzteilservice",
+      "expressService": "Express-Service",
+      "partnerWerden": "Partner werden",
+      "serienproduktion": "Serienproduktion",
+      "produktEntwicklung": "Produkt-Entwicklung",
+      "individuelleAnfrage": "Individuelle Anfrage"
+    }
+  },
+  "portfolio": {
+    "heading": "Additive Fertigung: Von Ersatzteilen bis zu 3D-gedruckten Werkzeugen",
+    "subheading": "Unsere Leistungen im Überblick",
+    "wasFuerDich": "Was wir für Dich tun",
+    "praxisbeispiel": "Praxisbeispiel",
+    "sections": {
+      "nachfertigung": {
+        "title": "Nachfertigung",
+        "description": "Wir reproduzieren nicht mehr erhältliche Bauteile präzise nach – vom einfachen Gehäuseteil bis zur komplexen Mechanik.",
+        "example": "Führungsschiene einer Küchenschublade – nach Original gescannt und in SLA-Verfahren reproduziert."
+      },
+      "rapidPrototyping": {
+        "title": "Rapid Prototyping",
+        "description": "Von der Idee zum funktionalen Prototyp in kürzester Zeit. Ideal für Produktentwicklung und Tests.",
+        "example": "Entwicklung eines neuen Gehäusedesigns für ein medizinisches Gerät."
+      },
+      "kleinserie": {
+        "title": "Flexible Kleinserienfertigung",
+        "description": "Kosteneffiziente Fertigung von Kleinserien ohne Werkzeugkosten. Ideal für 1-500 Stück.",
+        "example": "Produktion von 50 Halterungen für einen Maschinenhersteller – just in time geliefert."
+      },
+      "vorrichtungen": {
+        "title": "Fertigung von Vorrichtungen",
+        "description": "Individuelle Produktionsvorrichtungen, Halterungen und Lehren für Ihre Fertigung.",
+        "example": "Montagehilfe für eine Automobil-Fertigungslinie."
+      }
+    }
+  },
+  "material": {
+    "heading": "Kunststoffe für vielseitige Anwendungen",
+    "subheading": "Das richtige Material für Ihr Projekt",
+    "verfahren": "Verfahren",
+    "vorteile": "Vorteile:",
+    "geeignetFuer": "Geeignet für:",
+    "materials": {
+      "nylonPA12": {
+        "title": "Nylon PA12 – Der belastbare Allrounder",
+        "verfahren": "SLS (Selective Laser Sintering)",
+        "vorteile": "Nylon PA12 ist ein echtes Multitalent im 3D-Druck. Es bietet eine hervorragende Balance aus Stabilität, Flexibilität und Detailtreue. Die gedruckten Teile sind belastbar, langlebig und funktional.",
+        "geeignetFuer": [
+          "Maßgenaue Zahnräder",
+          "Befestigungsclips für Regale oder Kabel",
+          "Passgenaue Adapter für Haushaltsgeräte"
+        ]
+      },
+      "pla": {
+        "title": "PLA – Nachhaltig, präzise und leicht zu verarbeiten",
+        "verfahren": "FDM (Fused Deposition Modeling)",
+        "vorteile": "PLA ist ein biologisch abbaubares Polymer aus nachwachsenden Rohstoffen. Einfach zu verarbeiten, geringe Schrumpfung, in zahlreichen Farben verfügbar.",
+        "geeignetFuer": [
+          "Dekorative Vasen, Schalen oder Blumentöpfe",
+          "Namensschilder oder Türschilder",
+          "DIY-Geschenkideen wie personalisierte Halter"
+        ]
+      },
+      "petg": {
+        "title": "PETG – Der robuste Allround-Kompromiss",
+        "verfahren": "FDM (Fused Deposition Modeling)",
+        "vorteile": "PETG vereint die einfache Verarbeitung von PLA mit der höheren Beständigkeit von ABS. Feuchtigkeitsbeständig und temperaturstabil bis ca. 70–80 °C.",
+        "geeignetFuer": [
+          "Gehäuse für Elektronikgeräte",
+          "Wasserdichte Behälter",
+          "Ersatzteile für Haushaltsgeräte"
+        ]
+      },
+      "asa": {
+        "title": "ASA – UV-beständig und wetterfest",
+        "verfahren": "FDM (Fused Deposition Modeling)",
+        "vorteile": "ASA ist speziell für den Außeneinsatz entwickelt. UV-beständig, wetterfest und stabil bei starker Sonneneinstrahlung.",
+        "geeignetFuer": [
+          "Außenleuchtengehäuse",
+          "Kfz-Anbauteile oder Außenspiegel",
+          "Gartengeräte"
+        ]
+      },
+      "tpu": {
+        "title": "TPU – Flexibel, elastisch, stoßdämpfend",
+        "verfahren": "FDM / SLS",
+        "vorteile": "TPU ist ein gummiartiges Filament mit hoher Flexibilität, Reißfestigkeit und Abriebbeständigkeit. Ideal für stoßabsorbierende Teile.",
+        "geeignetFuer": [
+          "Schutzschalen für Smartphones",
+          "Dichtungsringe oder flexible Verbindungsstücke",
+          "Schuhsohlen oder Griffe"
+        ]
+      },
+      "resin": {
+        "title": "Resin (Kunstharz) – Höchste Detailgenauigkeit",
+        "verfahren": "SLA / DLP",
+        "vorteile": "Resin-Drucke zeichnen sich durch extreme Oberflächenqualität und Detailgenauigkeit aus. Ideal für filigrane Modelle und Prototypen.",
+        "geeignetFuer": [
+          "Schmuck und Modellteile",
+          "Dentalmodelle",
+          "Hochdetaillierte Prototypen"
+        ]
+      }
+    }
+  },
+  "wie3dDruck": {
+    "heading": "Wie funktioniert 3D-Druck?",
+    "subheading": "Die Grundprinzipien erklärt",
+    "intro": "3D-Druck, auch bekannt als additive Fertigung, ist ein Verfahren, bei dem dreidimensionale Objekte schichtweise aus digitalem Design aufgebaut werden.",
+    "sections": {
+      "fdm": {
+        "title": "FDM – Fused Deposition Modeling",
+        "description": "Das am weitesten verbreitete 3D-Druckverfahren. Ein Kunststofffaden wird erhitzt und schichtweise aufgetragen."
+      },
+      "sls": {
+        "title": "SLS – Selective Laser Sintering",
+        "description": "Hochpräzises Verfahren für komplexe Geometrien. Ein Laser sintert Kunststoffpulver schichtweise zusammen."
+      },
+      "sla": {
+        "title": "SLA – Stereolithografie",
+        "description": "Ein UV-Laser härtet flüssiges Kunstharz aus. Höchste Oberflächenqualität und Detailgenauigkeit."
+      }
+    }
+  },
+  "medizintechnik": {
+    "heading": "3D-Druck für die Medizintechnik",
+    "subheading": "Präzision, die Leben verbessert",
+    "intro": "Jedes medizinische Gerät ist anders – und genau darauf reagieren wir mit unserem individuellen Ersatzteilservice.",
+    "sections": {
+      "kosteneffizienz": {
+        "title": "Kosteneffizienz",
+        "description": "Die Reparatur von medizintechnischen Geräten lohnt sich – vor allem, wenn Ersatzteile vom Hersteller gar nicht mehr verfügbar sind."
+      },
+      "nachhaltigkeit": {
+        "title": "Nachhaltigkeit",
+        "description": "Reparieren statt wegwerfen – dieser Grundsatz wird in der Medizintechnik immer wichtiger."
+      }
+    },
+    "cta": "Jetzt Anfragen"
+  },
+  "nachhaltigkeit": {
+    "heading": "Nachhaltigkeit trifft Innovation",
+    "intro": "In einer Welt, die zunehmend nach Lösungen sucht, steht der 3D-Druck an vorderster Front der nachhaltigen Revolution.",
+    "sections": {
+      "reparieren": {
+        "title": "Reparieren statt Wegwerfen: Der Schlüssel zur Nachhaltigkeit",
+        "warum": "Warum 3D-Druck und Nachhaltigkeit Hand in Hand gehen",
+        "description": "Der 3D-Druck transformiert unsere Art zu denken, zu entwerfen und zu fertigen. Indem Material nur dort hinzugefügt wird, wo es benötigt wird, minimieren wir Abfall."
+      },
+      "kreislauf": {
+        "title": "Kreislaufwirtschaft durch 3D-Druck",
+        "description": "Wir unterstützen eine Kreislaufwirtschaft, indem wir defekte Teile reparieren statt sie zu entsorgen."
+      }
+    }
+  },
+  "wald": {
+    "heading": "Wir pflanzen einen Wald, bist Du dabei?",
+    "subheading": "Mission Nachhaltigkeit",
+    "description": "Für jedes zweite bestellte Ersatzteil pflanzen wir gemeinsam mit PLANT-MY-TREE einen Baum. Du wirst zertifizierter Baumpate mit eigener Urkunde!",
+    "partnership": "Unsere Partnerschaft mit PLANT-MY-TREE",
+    "partnershipDesc": "PLANT-MY-TREE ist eine zertifizierte Organisation, die nachhaltige Aufforstungsprojekte betreibt.",
+    "cta": "Jetzt Baum pflanzen"
+  },
+  "versandanleitung": {
+    "heading": "Versandanleitung",
+    "subheading": "So sendest Du Dein Teil zu uns",
+    "intro": "Damit Dein Teil sicher ankommt und schnell bearbeitet werden kann, beachte bitte diese Verpackungshinweise.",
+    "steps": {
+      "1": {
+        "number": "01",
+        "title": "Teil reinigen",
+        "description": "Stelle sicher, dass Dein Teil sauber ist, bevor Du es einsendest. Schmutz oder Fett kann die Scanqualität beeinträchtigen."
+      },
+      "2": {
+        "number": "02",
+        "title": "Sicher verpacken",
+        "description": "Wickle Dein Teil in Luftpolsterfolie oder weiches Material. Lege es in einen stabilen Karton mit ausreichend Polsterung."
+      },
+      "3": {
+        "number": "03",
+        "title": "Mitgeliefertes Label verwenden",
+        "description": "Nach Auftragsbestätigung erhältst Du per E-Mail ein versichertes Versandlabel. Drucke es aus und befestige es an Deinem Paket."
+      },
+      "4": {
+        "number": "04",
+        "title": "Bei Paketshop abgeben",
+        "description": "Gib Dein Paket beim nächstgelegenen Paketshop ab. Bewahre den Beleg für die Sendungsverfolgung auf."
+      }
+    },
+    "tipsHeading": "Verpackungstipps",
+    "tips": [
+      "Verwende einen Karton, der an allen Seiten mindestens 5 cm größer als das Teil ist",
+      "Fülle Hohlräume mit zerknülltem Papier oder Schaumstoffchips aus",
+      "Markiere zerbrechliche Teile deutlich als ZERBRECHLICH",
+      "Lege einen Zettel mit Deiner Bestellnummer in das Paket"
+    ],
+    "cta": "Jetzt Anfragen"
+  },
+  "faq": {
+    "heading": "Häufig gestellte Fragen",
+    "searchPlaceholder": "Suchst du etwas?",
+    "categories": {
+      "allgemein": "Allgemein",
+      "reparatur": "Reparatur & Produktion",
+      "versand": "Versand",
+      "unternehmen": "Für Unternehmen"
+    },
+    "allgemein": [
+      {
+        "question": "Wann ist dieser Service interessant für mich?",
+        "answer": "Unser Service ist für dich genau richtig, wenn:\n• Der Hersteller eines Produktes keine einzelnen Ersatzteile (mehr) verkauft\n• Dein Teil zerbrochen oder gerissen ist\n• Eine Ecke fehlt\n• Es anderweitig kaputt ist, zum Beispiel ein Gewinde verschlissen ist\n• Ein Teil von mehreren verschwunden ist\n• Du ein Teil individualisieren möchtest"
+      },
+      {
+        "question": "Wie wird mein Ersatzteil mit 3D Druck erstellt?",
+        "answer": "Unser Prozess ist einfach und transparent: Du stellst eine Anfrage, sendest uns Dein kaputtes Teil zu, wir scannen, reparieren und 3D drucken es neu – und senden Dir Dein Ersatzteil anschließend versichert wieder zurück."
+      },
+      {
+        "question": "Wie lange dauert es, bis ich mein Ersatzteil bekomme?",
+        "answer": "Von Deiner Anfrage, bis Du Dein fertiges Ersatzteils in den Händen hältst, vergehen im Schnitt 1-2 Wochen. Muss es mal schneller gehen, bieten wir Dir unseren Express Service an!"
+      },
+      {
+        "question": "Wie viele Kopien kann ich bestellen?",
+        "answer": "Du kannst so viele Kopien bestellen, wie Du möchtest! Wir speichern die Datei Deines Ersatzteils intern für dich ab!"
+      },
+      {
+        "question": "Was, wenn ich später nochmal dasselbe Teil brauche?",
+        "answer": "Wir speichern die 3D Druckdatei Deines Ersatzteils für Dich und du kannst jederzeit nachbestellen."
+      },
+      {
+        "question": "Welche Infos braucht ihr von mir?",
+        "answer": "Alle relevanten Infos fragen wir in unserem Ersatzteilformular ab."
+      },
+      {
+        "question": "Ich benötige noch Hilfe oder habe noch Fragen.",
+        "answer": "Kein Problem, sende uns einfach eine Anfrage mit allen Details die Dir noch unklar sind!"
+      }
+    ],
+    "reparatur": [
+      {
+        "question": "Welche Materialien könnt ihr drucken?",
+        "answer": "Wir drucken in: Nylon PA12 (SLS), PLA, PETG, ASA, TPU (FDM) sowie Resin (SLA/DLP)."
+      },
+      {
+        "question": "Wie groß kann das Teil sein?",
+        "answer": "S (bis 5cm), M (bis 10cm), L (bis 16cm) und EXTRA für besonders große Teile."
+      },
+      {
+        "question": "Kann ich auch Metallteile drucken lassen?",
+        "answer": "Ja, Metalldruck ist über unser SLM-Verfahren als Zusatzoption möglich."
+      }
+    ],
+    "versand": [
+      {
+        "question": "Wie funktioniert der Versand meines Teils?",
+        "answer": "Nach Auftragsbestätigung erhältst Du ein versichertes Versandlabel per E-Mail."
+      },
+      {
+        "question": "Sind Versandkosten im Preis enthalten?",
+        "answer": "Ja! In unseren Paketen ist der versicherte Hin- und Rückversand enthalten."
+      },
+      {
+        "question": "In welche Länder versendet ihr?",
+        "answer": "Wir versenden innerhalb Deutschlands und in ausgewählte EU-Länder."
+      }
+    ],
+    "unternehmen": [
+      {
+        "question": "Bietet ihr Mengenrabatte an?",
+        "answer": "Ja, für Kleinserienfertigung und größere Stückzahlen bieten wir attraktive Staffelpreise."
+      },
+      {
+        "question": "Kann ich ein NDA abschließen?",
+        "answer": "Selbstverständlich. Wir behandeln alle Kundendaten vertraulich."
+      },
+      {
+        "question": "Wie schnell können Expressaufträge bearbeitet werden?",
+        "answer": "Mit unserem Express-Service sind Lieferzeiten von 3-5 Werktagen möglich."
+      }
+    ]
+  },
+  "footer": {
+    "newsletter": {
+      "heading": "Newsletter anmelden & Vorteile sichern",
+      "placeholder": "Email *",
+      "consent": "Zum Newsletter anmelden & Vorteile sichern *",
+      "submit": "Absenden"
+    },
+    "links": {
+      "support": "Support",
+      "impressum": "Impressum",
+      "datenschutz": "Datenschutzerklärung",
+      "agb": "AGB",
+      "widerruf": "Widerrufsbelehrung"
+    },
+    "copyright": "© 2025 Ersatzteildrucken.de"
+  },
+  "meta": {
+    "title": "Ersatzteildrucken.de – 3D gedruckte Ersatzteile",
+    "description": "Wir scannen defekte Bauteile, reparieren sie digital & fertigen präzise 3D-Drucke an."
+  }
+}
